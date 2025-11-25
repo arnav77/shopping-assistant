@@ -1,0 +1,16 @@
+setup.py
+app/__init__.py
+app/__main__.py
+app/config.py
+app/main.py
+app/api/__init__.py
+app/mcp_servers/__init__.py
+app/mcp_servers/amazon.py
+app/mcp_servers/base.py
+app/mcp_servers/datayuge.py
+app/mcp_servers/google_shopping.py
+shopping_assistant.egg-info/PKG-INFO
+shopping_assistant.egg-info/SOURCES.txt
+shopping_assistant.egg-info/dependency_links.txt
+shopping_assistant.egg-info/requires.txt
+shopping_assistant.egg-info/top_level.txt

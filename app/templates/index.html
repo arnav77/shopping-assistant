@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{{ app_name }} - Shopping Assistant</title>
+    <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="stylesheet" href="/static/css/styles.css">
+</head>
+<body class="bg-gray-100">
+    <div class="flex flex-col h-screen">
+        <!-- Header -->
+        <header class="bg-blue-600 text-white p-4 shadow-md">
+            <div class="container mx-auto flex justify-between items-center">
+                <h1 class="text-2xl font-bold">{{ app_name }}</h1>
+                <div class="flex space-x-4">
+                    <button id="clearChat" class="px-3 py-1 bg-blue-700 rounded hover:bg-blue-800">
+                        <i class="fas fa-trash-alt"></i> Clear Chat
+                    </button>
+                </div>
+            </div>
+        </header>
+
+        <!-- Main Chat Area -->
+        <main class="flex-1 overflow-y-auto p-4 container mx-auto">
+            <div id="chatContainer" class="space-y-4">
+                <!-- Messages will be inserted here by JavaScript -->
+                <div class="chat-message bot-message">
+                    <div class="bg-white p-4 rounded-lg shadow max-w-3xl mx-auto">
+                        <p>Hi! I'm your shopping assistant. What product would you like to compare today?</p>
+                    </div>
+                </div>
+            </div>
+        </main>
+
+        <!-- Input Area -->
+        <footer class="bg-white border-t p-4">
+            <div class="container mx-auto">
+                <form id="chatForm" class="flex space-x-2">
+                    <input 
+                        type="text" 
+                        id="userInput" 
+                        placeholder="Type your message here..." 
+                        class="flex-1 p-3 border rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500"
+                        autocomplete="off"
+                    >
+                    <button 
+                        type="submit" 
+                        class="bg-blue-600 text-white px-6 py-3 rounded-lg hover:bg-blue-700 focus:outline-none focus:ring-2 focus:ring-blue-500"
+                    >
+                        <i class="fas fa-paper-plane"></i> Send
+                    </button>
+                </form>
+                <div id="suggestions" class="flex flex-wrap gap-2 mt-2">
+                    <!-- Quick suggestion buttons will be inserted here -->
+                </div>
+            </div>
+        </footer>
+    </div>
+
+    <script src="/static/js/chat.js"></script>
+</body>
+</html>
